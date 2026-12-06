@@ -1,0 +1,13 @@
+// Two gates: XNOR of in1 and in2, then XOR with in3
+module top_module (
+    input  in1,
+    input  in2,
+    input  in3,
+    output out );
+
+    wire xnor_out;
+
+    assign xnor_out = ~(in1 ^ in2);
+    assign out      = xnor_out ^ in3;
+
+endmodule
